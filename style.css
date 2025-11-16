@@ -1,0 +1,30 @@
+/* Default Light Theme Background and Text */
+body {
+    background: white;       /* Light background */
+    color: black;            /* Dark text */
+    font-family: Arial, sans-serif;
+    transition: 0.4s ease-in-out;   /* Smooth theme transition */
+}
+
+/* Page container alignment */
+.container {
+    text-align: center;
+    margin-top: 80px;
+}
+
+/* Button Styling */
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    background: #007bff;     /* Blue button */
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;         /* Hover animation */
+}
+
+/* Button hover effect */
+button:hover {
+    transform: scale(1.1);    /* Button grows on hover */
+}
